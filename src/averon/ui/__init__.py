@@ -1,0 +1,1 @@
+"""Optional Gradio UI (premium, single-accent)."""

@@ -1,0 +1,14 @@
+# Example reverse proxy / load balancer in front of Averon API
+upstream averon_backend {
+    server 127.0.0.1:8000;
+    # add more instances if you run multiple workers
+}
+
+server {
+    listen 80;
+    location / {
+        proxy_pass http://averon_backend;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+    }
+}

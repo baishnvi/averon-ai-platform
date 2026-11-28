@@ -61,3 +61,14 @@ Default remains the stub so the zip runs offline.
 
 ## With two more weeks
 - Cross-encoder re-ranker, Indic transliteration, real table extraction, DPDP erasure flow, load test.
+##Live Demo
+<img width="1366" height="768" alt="Screenshot (668)" src="https://github.com/user-attachments/assets/5827c017-6661-4ffc-b49e-8191e10fa3b9" />
+
+<img width="1366" height="768" alt="Screenshot (669)" src="https://github.com/user-attachments/assets/8d1b5e58-2f73-416f-80f0-4cb073e21163" />
+
+<img width="1366" height="768" alt="Screenshot (670)" src="https://github.com/user-attachments/assets/7fdf6d5b-c0af-4976-a3e7-d45fff60059a" />
+
+<img width="1366" height="768" alt="Screenshot (671)" src="https://github.com/user-attachments/assets/e702ccbc-9b83-44b9-bc34-1efd7db511dd" />
+
+
+
